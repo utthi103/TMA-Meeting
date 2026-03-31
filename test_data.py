@@ -1,7 +1,7 @@
 class LoginData:
     BASE_URL = "https://conference.tma.com.vn"
-    EMAIL = "lqnhatnam@tma.com.vn"
-    PASSWORD = "12345678x@X"
+    EMAIL = "truongthiutthi2003@gmail.com"
+    PASSWORD = "12345678x@cX"
 
 class MeetingData:
     TOPIC = "Test1 Playwright"
